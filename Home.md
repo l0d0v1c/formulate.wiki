@@ -1,6 +1,6 @@
 Change logs:
 * 1.1: adding n-components eutectic
-* 1.2: adding temperature of equilibium colculation
+* 1.2: adding temperature of equilibium calculation
 * 1.3: adding enthalpy of formation by PM3/AM1
 
 
